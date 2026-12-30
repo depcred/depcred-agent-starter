@@ -4,6 +4,12 @@ on:
   release:
     types: [published]
   workflow_dispatch:
+    inputs:
+      force_oidc:
+        description: "Attempt tokenless npm Trusted Publisher OIDC even without NPM_TOKEN"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -20,7 +26,20 @@ jobs:
           registry-url: "https://registry.npmjs.org"
       - name: Run Node test suite
         run: node --test tests/test_node_packages.mjs
+      - name: Check npm publishing readiness
+        id: npm_ready
+        env:
+          HAS_TOKEN: ${{ secrets.NPM_TOKEN }}
+          FORCE_OIDC: ${{ inputs.force_oidc }}
+        run: |
+          if [[ -n "${HAS_TOKEN}" || "${FORCE_OIDC}" == "true" ]]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "Skipping npm publish until NPM_TOKEN or npm Trusted Publisher cooldown completes." >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Publish depcred-mcp, @depcred/math, and dsh-depcred with SLSA provenance
+        if: steps.npm_ready.outputs.ready == 'true'
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |

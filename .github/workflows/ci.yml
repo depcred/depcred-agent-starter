@@ -16,6 +16,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -23,6 +26,8 @@ jobs:
         run: python3 -m unittest discover -s tests -p "test_*.py" -v
       - name: Run Node MCP bridge, dsh-depcred & @depcred/math tests
         run: node --test tests/test_node_packages.mjs
-      - name: Verify @depcred/math JSR dry-run & zero slow types
+      - name: Lint @depcred/math JSDoc completeness & verify JSR dry-run
         working-directory: packages/math
-        run: npx --yes jsr publish --dry-run --allow-dirty
+        run: |
+          deno doc --lint src/index.ts
+          deno publish --dry-run --allow-dirty

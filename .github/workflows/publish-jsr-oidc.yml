@@ -15,9 +15,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: denoland/setup-deno@v2
         with:
-          node-version: "22"
-      - name: Publish @depcred/math via OIDC
+          deno-version: v2.x
+      - name: Lint JSDoc & publish @depcred/math via OIDC
         working-directory: packages/math
-        run: npx --yes jsr publish
+        run: |
+          deno doc --lint src/index.ts
+          deno publish

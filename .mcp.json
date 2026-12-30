@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "depcred": {
+      "type": "http",
+      "url": "https://depcred.com/mcp"
+    }
+  }
+}

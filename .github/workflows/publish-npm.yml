@@ -1,0 +1,29 @@
+name: Publish npm Packages (OIDC Provenance)
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  npm-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+      - name: Run Node test suite
+        run: node --test tests/test_node_packages.mjs
+      - name: Publish depcred-mcp, @depcred/math, and dsh-depcred with SLSA provenance
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          npm publish --provenance --access public
+          npm publish ./packages/math --provenance --access public
+          npm publish ./packages/dsh-depcred --provenance --access public

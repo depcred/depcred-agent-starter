@@ -1,0 +1,19 @@
+{
+  "name": "depcred",
+  "version": "1.0.0",
+  "description": "De-inflated Python/AI package adoption, Star-to-Install divergence, and maintainer survival checks via keyless DepCred MCP.",
+  "author": {
+    "name": "DepCred",
+    "url": "https://depcred.com"
+  },
+  "homepage": "https://depcred.com",
+  "repository": "https://github.com/depcred/depcred-agent-starter",
+  "license": "MIT",
+  "keywords": [
+    "dependencies",
+    "pypi",
+    "supply-chain",
+    "mcp",
+    "credibility"
+  ]
+}

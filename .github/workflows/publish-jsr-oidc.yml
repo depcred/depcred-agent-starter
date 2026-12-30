@@ -1,0 +1,23 @@
+name: Publish JSR (@depcred/math OIDC)
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  jsr-publish:
+    name: Publish @depcred/math to JSR.io with SLSA provenance
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Publish @depcred/math via OIDC
+        working-directory: packages/math
+        run: npx --yes jsr publish

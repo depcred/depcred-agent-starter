@@ -1,0 +1,38 @@
+{
+  "name": "depcred-mcp",
+  "version": "1.0.0",
+  "description": "Keyless MCP stdio bridge & 3-second CLI for DepCred (depcred.com) de-inflated Python/AI package adoption & survival telemetry.",
+  "mcpName": "com.depcred/mcp",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "depcred-mcp": "./bin/depcred-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/depcred/depcred-agent-starter.git"
+  },
+  "homepage": "https://depcred.com",
+  "bugs": {
+    "url": "https://github.com/depcred/depcred/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "dependencies",
+    "pypi",
+    "python",
+    "supply-chain",
+    "depcred"
+  ]
+}

@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "depcred"
+version = "1.0.0"
+description = "Zero-dependency Python SDK, CI gate CLI, and stdio MCP bridge for DepCred (depcred.com) de-inflated dependency adoption & survival telemetry."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+  { name = "DepCred", email = "security@depcred.com" },
+]
+keywords = [
+  "dependencies",
+  "supply-chain",
+  "pypi",
+  "mcp",
+  "model-context-protocol",
+  "sbom",
+  "depcred",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: System :: Software Distribution",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://depcred.com"
+Documentation = "https://depcred.com/methodology"
+Repository = "https://github.com/depcred/depcred-agent-starter"
+Issues = "https://github.com/depcred/depcred/issues"
+
+[project.scripts]
+depcred = "depcred.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

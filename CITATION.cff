@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "DepCred: Open-Source Dependency De-Inflated Adoption and Maintainer Survival Infrastructure"
+message: "If you use DepCred telemetry, MCP tools, or @depcred/math in research or engineering tooling, please cite this software."
+type: software
+authors:
+  - name: "DepCred Research & Engineering"
+    website: "https://depcred.com"
+repository-code: "https://github.com/depcred/depcred-agent-starter"
+url: "https://depcred.com"
+abstract: >-
+  Objective five-gate (G1-G5) statistical calibration infrastructure stripping mirror syncers
+  and CI container loops from PyPI installation telemetry, benchmarking unique-family
+  role-quantile GitHub Star-to-Install divergence, and protecting mature stable bedrock libraries.
+keywords:
+  - open-source-supply-chain
+  - pypi-telemetry
+  - dependency-credibility
+  - model-context-protocol
+  - star-divergence
+license: MIT
+version: "2.1.0"
+date-released: "2026-12-30"

@@ -1,0 +1,15 @@
+{
+  "name": "@depcred/math",
+  "version": "2.1.0",
+  "license": "MIT",
+  "description": "Zero-dependency V2.1 G1-G5 dependency download de-inflation, role-quantile Star divergence, 7-redline survival scorer, #reqs= TOML/PEP 508 parser, and DC-SEAL-V1 SHA-256 engine.",
+  "exports": "./src/index.ts",
+  "publish": {
+    "include": [
+      "LICENSE",
+      "README.md",
+      "jsr.json",
+      "src/**/*.ts"
+    ]
+  }
+}

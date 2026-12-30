@@ -1,0 +1,33 @@
+name: Publish PyPI (OIDC Trusted Publisher)
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  pypi-publish:
+    name: Build & Publish depcred to PyPI via OIDC
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/depcred
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install build frontend
+        run: python -m pip install --upgrade build
+      - name: Run unit tests before packaging
+        run: python -m unittest discover -s tests -p "test_*.py" -v
+      - name: Build sdist and pure-Python wheel
+        run: python -m build
+      - name: Publish to PyPI with PEP 740 cryptographic attestations
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          attestations: true

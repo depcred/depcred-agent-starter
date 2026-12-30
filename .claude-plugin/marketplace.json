@@ -1,0 +1,15 @@
+{
+  "name": "depcred-marketplace",
+  "owner": {
+    "name": "DepCred",
+    "email": "security@depcred.com"
+  },
+  "plugins": [
+    {
+      "name": "depcred",
+      "source": "./",
+      "description": "Audit Python & AI package credibility, strip mirror/CI download noise, and check 7 supply-chain survival signals.",
+      "version": "1.0.0"
+    }
+  ]
+}

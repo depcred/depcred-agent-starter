@@ -1,0 +1,32 @@
+{
+  "name": "dsh-depcred",
+  "version": "1.0.0",
+  "description": "Zero-dependency terminal dependency credibility shell & MCP config generator powered by DepCred (depcred.com).",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "dsh-depcred": "./bin/dsh-depcred.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/depcred/depcred-agent-starter.git",
+    "directory": "packages/dsh-depcred"
+  },
+  "homepage": "https://depcred.com",
+  "keywords": [
+    "cli",
+    "dependencies",
+    "pypi",
+    "mcp",
+    "audit",
+    "depcred"
+  ]
+}

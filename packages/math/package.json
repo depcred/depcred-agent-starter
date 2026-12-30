@@ -1,0 +1,37 @@
+{
+  "name": "@depcred/math",
+  "version": "2.1.0",
+  "description": "Zero-dependency V2.1 G1-G5 dependency download de-inflation, role-quantile Star divergence, 7-redline survival scorer, and #reqs= manifest parser.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/depcred/depcred-agent-starter.git",
+    "directory": "packages/math"
+  },
+  "homepage": "https://depcred.com",
+  "keywords": [
+    "dependencies",
+    "pypi",
+    "telemetry",
+    "supply-chain",
+    "pep508",
+    "pyproject",
+    "depcred"
+  ]
+}

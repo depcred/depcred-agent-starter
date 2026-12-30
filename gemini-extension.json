@@ -1,0 +1,11 @@
+{
+  "name": "depcred",
+  "version": "1.0.0",
+  "description": "Keyless Python/AI dependency adoption de-inflation & maintainer survival MCP server + Agent Skill.",
+  "contextFileName": "skills/depcred/SKILL.md",
+  "mcpServers": {
+    "depcred": {
+      "httpUrl": "https://depcred.com/mcp"
+    }
+  }
+}

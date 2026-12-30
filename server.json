@@ -3,7 +3,7 @@
   "name": "com.depcred/mcp",
   "title": "DepCred — Dependency Credibility & Adoption",
   "description": "De-inflated Python/AI package adoption, Star divergence, and maintainer survival telemetry.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://depcred.com",
   "repository": {
     "url": "https://github.com/depcred/depcred-agent-starter",
@@ -32,6 +32,22 @@
     }
   ],
   "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "depcred",
+      "version": "1.0.0",
+      "runtimeHint": "uvx",
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "transport": {
+        "type": "stdio"
+      }
+    },
     {
       "registryType": "oci",
       "identifier": "ghcr.io/depcred/mcp:1.0.0",

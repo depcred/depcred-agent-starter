@@ -1,0 +1,31 @@
+name: Sync GitHub Pages Technical Portal
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs_site/**"
+      - ".github/workflows/deploy-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-gh-pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish static technical portal to gh-pages branch
+        run: |
+          TMP_SITE="$(mktemp -d)"
+          cp -R docs_site/. "${TMP_SITE}/"
+          touch "${TMP_SITE}/.nojekyll"
+          git config user.name "depcred"
+          git config user.email "depcred@users.noreply.github.com"
+          git checkout --orphan gh-pages-next
+          git rm -rf . >/dev/null 2>&1 || true
+          cp -R "${TMP_SITE}/." .
+          git add -A
+          git commit -m "docs(pages): sync DepCred V2.1 technical documentation portal"
+          git push origin HEAD:refs/heads/gh-pages --force

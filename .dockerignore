@@ -4,6 +4,8 @@ node_modules
 packages
 src
 tests
+docs
+docs_site
 __pycache__
 dist
 build

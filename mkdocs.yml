@@ -1,0 +1,18 @@
+site_name: DepCred Technical Documentation (V2.1)
+site_description: Five-gate (G1-G5) open-source dependency download de-inflation, unique-family role-quantile Star divergence, and keyless MCP protocol specification.
+site_author: DepCred Research & Engineering
+site_url: https://depcred.readthedocs.io/en/latest/
+repo_url: https://github.com/depcred/depcred-agent-starter
+repo_name: depcred/depcred-agent-starter
+copyright: "Copyright (c) 2026 DepCred (https://depcred.com) — MIT / CC BY 4.0"
+
+theme:
+  name: readthedocs
+  highlightjs: true
+
+nav:
+  - Overview: index.md
+  - V2.1 Five-Gate Methodology: methodology.md
+  - Keyless MCP & Agent Skills: mcp-and-skills.md
+  - Python SDK & JSR Math Kernel: sdk-and-math.md
+  - Empirical 8-Track Benchmarks: benchmarks.md

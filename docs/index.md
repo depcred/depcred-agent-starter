@@ -24,5 +24,7 @@
 | **GHCR Multi-Arch OCI Image** | `ghcr.io/depcred/mcp:1.0.0` | [https://github.com/depcred/depcred-agent-starter/pkgs/container/mcp](https://github.com/depcred/depcred-agent-starter) |
 | **Agent Skill (`skills.sh`)** | `depcred/depcred-agent-starter` | `npx skills add depcred/depcred-agent-starter` |
 | **CERN Zenodo Whitepaper DOI** | `10.5281/zenodo.25825485` | [https://doi.org/10.5281/zenodo.25825485](https://doi.org/10.5281/zenodo.25825485) |
+| **OSF Registries Study Protocol** | `osf.io/2cy57` | [https://osf.io/2cy57](https://osf.io/2cy57) |
 | **Kaggle `CC BY 4.0` Benchmark** | `depcred` Dataset (`V2.1`) | [https://www.kaggle.com/datasets/depcred/pypi-and-ai-dependency-de-inflation-benchmark-v2-1](https://www.kaggle.com/datasets/depcred/pypi-and-ai-dependency-de-inflation-benchmark-v2-1) |
+| **Hugging Face Static Space** | `spaces/depcred/depcred` | [https://huggingface.co/spaces/depcred/depcred](https://huggingface.co/spaces/depcred/depcred) |
 | **Postman Public API & MCP** | `DepCred Public API & MCP` | [https://www.postman.com/depcred-4342363/depcred-public-api-mcp/overview](https://www.postman.com/depcred-4342363/depcred-public-api-mcp/overview) |

@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 title: "DepCred: Open-Source Dependency De-Inflated Adoption and Maintainer Survival Infrastructure"
-message: "If you use DepCred telemetry, MCP tools, or @depcred/math in research or engineering tooling, please cite this software."
+message: "If you use DepCred telemetry, MCP tools, or @depcred/math in research or engineering tooling, please cite this software and methodology technical note."
 type: software
 authors:
   - name: "DepCred Research & Engineering"
     website: "https://depcred.com"
+doi: "10.5281/zenodo.25825485"
 repository-code: "https://github.com/depcred/depcred-agent-starter"
 url: "https://depcred.com"
 abstract: >-
@@ -19,4 +20,13 @@ keywords:
   - star-divergence
 license: MIT
 version: "2.1.0"
-date-released: "2026-12-30"
+date-released: "2026-12-31"
+preferred-citation:
+  type: report
+  title: "De-Inflating 800 Billion PyPI Requests and GitHub Star Bursts: A Five-Gate Statistical Calibration Methodology for Open-Source Dependency Adoption and Maintainer Survival"
+  authors:
+    - name: "DepCred Research & Engineering"
+  doi: "10.5281/zenodo.25825485"
+  url: "https://zenodo.org/records/25825485"
+  year: 2026
+  month: 12

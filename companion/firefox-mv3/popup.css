@@ -1,0 +1,249 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --bg-sub: #f8fafc;
+  --fg: #0f172a;
+  --fg-muted: #64748b;
+  --line: #e2e8f0;
+  --brand: #0369a1;
+  --good: #15803d;
+  --warn: #b45309;
+  --bad: #be123c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --bg-sub: #111827;
+    --fg: #f8fafc;
+    --fg-muted: #94a3b8;
+    --line: #1e293b;
+    --brand: #38bdf8;
+    --good: #4ade80;
+    --warn: #fbbf24;
+    --bad: #fb7185;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 360px;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 12.5px;
+  line-height: 1.45;
+  padding: 12px;
+}
+
+.dc-pop-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.dc-pop-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--fg);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.dc-pop-brand strong {
+  color: var(--brand);
+}
+
+.dc-pop-brand small {
+  color: var(--fg-muted);
+  font-weight: 400;
+  font-size: 11px;
+}
+
+.dc-pop-sandbox {
+  color: var(--brand);
+  text-decoration: none;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.dc-pop-sandbox:hover {
+  text-decoration: underline;
+}
+
+.dc-pop-search {
+  display: flex;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.dc-pop-search input {
+  flex: 1 1 auto;
+  border: 1px solid var(--line);
+  background: var(--bg-sub);
+  color: var(--fg);
+  border-radius: 6px;
+  padding: 6px 9px;
+  font-size: 12.5px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.dc-pop-search button {
+  border: 1px solid var(--brand);
+  background: var(--brand);
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.dc-pop-card {
+  background: var(--bg-sub);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.dc-pop-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.dc-pop-pkg {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-weight: 700;
+  font-size: 13.5px;
+}
+
+.dc-pop-score {
+  font-size: 20px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.dc-pop-score.good {
+  color: var(--good);
+}
+.dc-pop-score.warn {
+  color: var(--warn);
+}
+.dc-pop-score.bad {
+  color: var(--bad);
+}
+
+.dc-pop-summary {
+  margin: 6px 0 8px 0;
+  color: var(--fg-muted);
+  font-size: 11.5px;
+}
+
+.dc-pop-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 9px;
+}
+
+.dc-pop-metric {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 5px 7px;
+  background: var(--bg);
+}
+
+.dc-pop-metric span {
+  display: block;
+  font-size: 10.5px;
+  color: var(--fg-muted);
+}
+
+.dc-pop-metric strong {
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+}
+
+.dc-pop-badge-box {
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+
+.dc-pop-badge-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.dc-pop-code {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--fg);
+  padding: 6px 7px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 10.5px;
+  white-space: pre-wrap;
+  word-break: break-all;
+  margin-bottom: 7px;
+}
+
+.dc-pop-btns {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.dc-pop-fmt {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.dc-pop-btn {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--fg);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.dc-pop-btn.active,
+.dc-pop-btn:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.dc-pop-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  color: var(--fg-muted);
+  font-size: 10.5px;
+}
+
+.dc-pop-foot a {
+  color: var(--brand);
+  text-decoration: none;
+}

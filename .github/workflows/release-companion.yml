@@ -1,0 +1,43 @@
+name: Publish Browser Companion Release Assets (G4)
+
+on:
+  push:
+    tags:
+      - "companion-v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release-companion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble deterministic Firefox AMO & Edge/Chromium MV3 ZIPs
+        run: |
+          mkdir -p release_out
+          cp companion/depcred-companion.user.js release_out/depcred-companion.user.js
+          (cd companion/firefox-mv3 && zip -r -9 ../../release_out/depcred-companion-firefox-mv3-v2.1.0.zip .)
+          (cd companion/edge-chromium-mv3 && zip -r -9 ../../release_out/depcred-companion-edge-chromium-mv3-v2.1.0.zip .)
+          sha256sum release_out/* > release_out/SHA256SUMS.txt
+      - name: Create or update GitHub Release with Userscript & MV3 bundles
+        if: startsWith(github.ref, 'refs/tags/companion-v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG_NAME: ${{ github.ref_name }}
+        run: |
+          NOTES="Single-source, 100% unminified and zero-obfuscation **DepCred Browser Companion (\`PyPI.org\` & \`GitHub\`)** + Multi-Format Live README SVG Badge Studio (\`G4\`).
+
+          ### Included Artifacts
+          - \`depcred-companion.user.js\` — 1-click Userscript for Tampermonkey, Violentmonkey & Greasy Fork (\`@connect depcred.com\`, zero minification)
+          - \`depcred-companion-firefox-mv3-v2.1.0.zip\` — Firefox Add-ons (\`AMO\`) Manifest V3 bundle (\`companion@depcred.com\`, \`data_collection_permissions: none\`, \`permissions: []\`)
+          - \`depcred-companion-edge-chromium-mv3-v2.1.0.zip\` — Microsoft Edge Add-ons & Chrome/Brave/Arc Manifest V3 bundle (\`service_worker\`, \`permissions: []\`)
+          - \`SHA256SUMS.txt\` — Cryptographic SHA-256 checksums
+
+          Live interactive badge studio & 1-click install: https://depcred.com/?view=companion"
+          if gh release view "${TAG_NAME}" >/dev/null 2>&1; then
+            gh release upload "${TAG_NAME}" release_out/* --clobber
+          else
+            gh release create "${TAG_NAME}" release_out/* --title "DepCred Browser Companion & README Badges (${TAG_NAME})" --notes "${NOTES}"
+          fi

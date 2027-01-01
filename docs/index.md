@@ -28,3 +28,4 @@
 | **Kaggle `CC BY 4.0` Benchmark** | `depcred` Dataset (`V2.1`) | [https://www.kaggle.com/datasets/depcred/pypi-and-ai-dependency-de-inflation-benchmark-v2-1](https://www.kaggle.com/datasets/depcred/pypi-and-ai-dependency-de-inflation-benchmark-v2-1) |
 | **Hugging Face Static Space** | `spaces/depcred/depcred` | [https://huggingface.co/spaces/depcred/depcred](https://huggingface.co/spaces/depcred/depcred) |
 | **Postman Public API & MCP** | `DepCred Public API & MCP` | [https://www.postman.com/depcred-4342363/depcred-public-api-mcp/overview](https://www.postman.com/depcred-4342363/depcred-public-api-mcp/overview) |
+| **PyPI & GitHub Companion** | `companion@depcred.com` (`v2.1.0`) | [https://depcred.com/?view=companion](https://depcred.com/?view=companion) |

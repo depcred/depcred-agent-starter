@@ -143,6 +143,24 @@ console.log(ids); // ["fastapi", "pydantic", "six"]
 | [`.claude-plugin/`](./.claude-plugin/) | Claude Code Marketplace | One-command Claude Code plugin + MCP registration |
 | [`gemini-extension.json`](./gemini-extension.json) | Gemini CLI Extensions | Gemini CLI MCP + `SKILL.md` context extension |
 | [`Dockerfile`](./Dockerfile) | GHCR & Docker Hub | Multi-arch (`amd64`/`arm64`) non-root `stdio` OCI image |
+| [`companion/`](./companion/) | Greasy Fork · Firefox AMO · Edge MV3 | Zero-obfuscation `PyPI.org` & `GitHub` browser companion (`.user.js` & MV3) + multi-format README `/badge/*.svg` showcase |
+
+## 6. Browser Companion (`PyPI.org` & `GitHub`) & Live README SVG Badges (`G4`)
+
+- **1-Click Userscript (`Tampermonkey` / `Violentmonkey` / `Greasy Fork`)**:
+  - First-party edge URL: [`https://depcred.com/companion/depcred-companion.user.js`](https://depcred.com/companion/depcred-companion.user.js)
+  - Raw GitHub Auto-Sync URL: [`https://raw.githubusercontent.com/depcred/depcred-agent-starter/main/companion/depcred-companion.user.js`](https://raw.githubusercontent.com/depcred/depcred-agent-starter/main/companion/depcred-companion.user.js)
+- **Firefox Add-ons (`AMO`) & Microsoft Edge / Chromium Manifest V3 `.zip` Releases**:
+  - Download from [GitHub Releases (`companion-v2.1.0`)](https://github.com/depcred/depcred-agent-starter/releases/latest) or open [`https://depcred.com/?view=companion`](https://depcred.com/?view=companion)
+- **Multi-Format Live README Badges (`Markdown` · `reStructuredText .rst` · `HTML`)**:
+  ```markdown
+  [![DepCred](https://depcred.com/badge/pydantic.svg)](https://depcred.com/pkg/pydantic?src=badge)
+  ```
+  ```rst
+  .. image:: https://depcred.com/badge/pydantic.svg
+     :target: https://depcred.com/pkg/pydantic?src=badge
+     :alt: DepCred Dependency Credibility: pydantic
+  ```
 
 ## License
 

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DepCred Companion &amp; README Badge Studio</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="dc-pop-head">
+    <a class="dc-pop-brand" href="https://depcred.com/?src=companion" target="_blank" rel="noopener noreferrer">
+      <img src="icons/icon-32.png" width="22" height="22" alt="DepCred" />
+      <span>Dep<strong>Cred</strong></span>
+      <small>8,750+ Python &amp; AI Packages</small>
+    </a>
+    <a class="dc-pop-sandbox" href="https://depcred.com/#reqs=fastapi,pydantic,httpx,litellm,six&amp;src=companion" target="_blank" rel="noopener noreferrer">#reqs= Sandbox ↗</a>
+  </header>
+
+  <form id="dc-pop-form" class="dc-pop-search">
+    <input
+      id="dc-pop-input"
+      type="search"
+      autocomplete="off"
+      spellcheck="false"
+      placeholder="Package, owner/repo, or import (e.g. fastapi, bs4, six)"
+      value="pydantic"
+    />
+    <button type="submit">Audit</button>
+  </form>
+
+  <main id="dc-pop-result" class="dc-pop-result" aria-live="polite"></main>
+
+  <footer class="dc-pop-foot">
+    <span>Zero-cookie · Zero-upload · Objective registry telemetry</span>
+    <a href="https://depcred.com/methodology?src=companion" target="_blank" rel="noopener noreferrer">Methodology ↗</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

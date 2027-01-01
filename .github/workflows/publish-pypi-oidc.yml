@@ -11,6 +11,7 @@ permissions:
 
 jobs:
   pypi-publish:
+    if: github.event_name == 'workflow_dispatch' || !startsWith(github.event.release.tag_name, 'companion-')
     name: Build & Publish depcred to PyPI via OIDC
     runs-on: ubuntu-latest
     environment:

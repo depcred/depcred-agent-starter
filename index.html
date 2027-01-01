@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DepCred Technical Portal — Keyless MCP, SDKs &amp; Five-Gate Methodology</title>
+  <meta name="description" content="Official developer integration portal for DepCred (depcred.com): keyless Streamable HTTP MCP (com.depcred/mcp), PyPI depcred SDK, JSR @depcred/math, and V2.1 five-gate PyPI/AI adoption calibration." />
+  <link rel="canonical" href="https://depcred.com/" />
+  <style>
+    :root { color-scheme: light dark; --bg:#f8fafc; --card:#ffffff; --fg:#0f172a; --muted:#475569; --line:#e2e8f0; --blue:#0284c7; --green:#15803d; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#0b1120; --card:#111827; --fg:#f1f5f9; --muted:#94a3b8; --line:#1e293b; --blue:#38bdf8; --green:#22c55e; } }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-variant-numeric:tabular-nums; }
+    .wrap { max-width:980px; margin:0 auto; padding:36px 20px 64px; }
+    header { border-bottom:1px solid var(--line); padding-bottom:20px; margin-bottom:24px; }
+    .tag { font:600 12px/1 var(--mono); color:var(--blue); text-transform:uppercase; letter-spacing:.05em; }
+    h1 { margin:8px 0 8px; font-size:28px; line-height:1.25; }
+    h2 { margin:24px 0 10px; font-size:18px; }
+    p { margin:0 0 12px; color:var(--muted); }
+    .btns { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    .btn { display:inline-block; padding:8px 14px; border-radius:6px; border:1px solid var(--line); background:var(--card); color:var(--fg); text-decoration:none; font-weight:600; font-size:13.5px; }
+    .btn-primary { background:var(--blue); border-color:var(--blue); color:#fff; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; margin-top:18px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+    .card h3 { margin:0 0 6px; font-size:15px; }
+    pre, code { font-family:var(--mono); font-size:12.5px; }
+    pre { background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:12px; overflow-x:auto; margin:8px 0 0; }
+    table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; margin-top:10px; }
+    th, td { padding:9px 12px; border-bottom:1px solid var(--line); text-align:left; font-size:13.5px; }
+    th { font-size:11.5px; text-transform:uppercase; color:var(--muted); }
+    a { color:var(--blue); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="tag">DepCred Open Ecosystem Portal · DC-BUNDLE-V2:ddcf692e116d0767</div>
+      <h1>DepCred — Open-Source Dependency De-Inflated Adoption &amp; Survival Infrastructure</h1>
+      <p>GitHub counts Stars. PyPI counts raw CDN hits. DepCred strips mirror syncers and CI container loops across <strong>8,754 Python &amp; AI packages</strong> and <strong>4,382 organizations</strong>, serving sub-millisecond priors to AI coding agents and human engineers.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://depcred.com/?src=gh_pages">Launch Verification Terminal (depcred.com)</a>
+        <a class="btn" href="https://depcred.com/#reqs=fastapi,pydantic,litellm,six&amp;src=gh_pages">Open Zero-Upload #reqs= Sandbox</a>
+        <a class="btn" href="./methodology.html">V2.1 Five-Gate Methodology</a>
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25825485">CERN Zenodo Whitepaper (DOI)</a>
+        <a class="btn" href="https://depcred.readthedocs.io/en/latest/">Read the Docs</a>
+        <a class="btn" href="https://www.kaggle.com/datasets/depcred/pypi-and-ai-dependency-de-inflation-benchmark-v2-1">Kaggle Benchmark</a>
+        <a class="btn" href="https://huggingface.co/spaces/depcred/depcred">Hugging Face Space</a>
+        <a class="btn" href="https://depcred.com/?view=companion&amp;src=gh_pages">PyPI &amp; GitHub Companion</a>
+        <a class="btn" href="https://github.com/depcred/depcred-agent-starter">GitHub Starter Repository</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h3>1. Keyless Remote HTTP MCP (<code>com.depcred/mcp</code>)</h3>
+        <p>Zero API keys, &lt;120 token responses for Cursor, Claude Code, VS Code, Windsurf &amp; Codex:</p>
+        <pre>{"mcpServers":{"depcred":{"type":"http","url":"https://depcred.com/mcp"}}}</pre>
+      </div>
+      <div class="card">
+        <h3>2. Python SDK, Agent Skill &amp; OCI Container</h3>
+        <p>Pure-stdlib PyPI package (PEP 740 OIDC), Vercel <code>skills.sh</code>, and multi-arch GHCR container:</p>
+        <pre>npx skills add depcred/depcred-agent-starter
+pip install depcred &amp;&amp; depcred score pydantic
+docker run -i --rm ghcr.io/depcred/mcp:1.0.0</pre>
+      </div>
+      <div class="card">
+        <h3>3. JSR 100%-Score Math Kernel (<code>@depcred/math</code>)</h3>
+        <p>Bit-identical TypeScript G1–G5 scoring engine &amp; PEP 508 / TOML manifest parser:</p>
+        <pre>npx jsr add @depcred/math</pre>
+      </div>
+    </div>
+
+    <h2>Empirical V2.1 Eight-Track Calibration Summary (<code>N = 8,754</code>)</h2>
+    <table>
+      <thead>
+        <tr><th>Track</th><th>Packages</th><th>Aug-2026 G3 Step Ratio</th><th>Canonical Track Leaderboard</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>llm-sdks-gateways</code></td><td>199</td><td><code>0.6545</code></td><td><a href="https://depcred.com/category/llm-sdks-gateways?src=gh_pages">LLM SDKs &amp; Model Gateways</a></td></tr>
+        <tr><td><code>agent-frameworks</code></td><td>190</td><td><code>0.6726</code></td><td><a href="https://depcred.com/category/agent-frameworks?src=gh_pages">AI Agent &amp; Multi-Agent Orchestration</a></td></tr>
+        <tr><td><code>mcp-ai-toolchains</code></td><td>102</td><td><code>0.6201</code></td><td><a href="https://depcred.com/category/mcp-ai-toolchains?src=gh_pages">MCP &amp; Structured AI Toolchains</a></td></tr>
+        <tr><td><code>web-async-http</code></td><td>825</td><td><code>0.7489</code></td><td><a href="https://depcred.com/category/web-async-http?src=gh_pages">Web Frameworks &amp; Async HTTP</a></td></tr>
+        <tr><td><code>data-compute-storage</code></td><td>766</td><td><code>0.6792</code></td><td><a href="https://depcred.com/category/data-compute-storage?src=gh_pages">Data Validation, Compute &amp; DB Engines</a></td></tr>
+        <tr><td><code>rag-vector-parsers</code></td><td>343</td><td><code>0.7463</code></td><td><a href="https://depcred.com/category/rag-vector-parsers?src=gh_pages">RAG, Vector Search &amp; Document Parsing</a></td></tr>
+        <tr><td><code>devtools-quality-cli</code></td><td>2,379</td><td><code>0.7322</code></td><td><a href="https://depcred.com/category/devtools-quality-cli?src=gh_pages">Modern DevTools, Typing &amp; Testing</a></td></tr>
+        <tr><td><code>bedrock-legacy-baselines</code></td><td>3,950</td><td><code>0.7231</code></td><td><a href="https://depcred.com/category/bedrock-legacy-baselines?src=gh_pages">Mature Bedrock &amp; Maintenance Baselines</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
